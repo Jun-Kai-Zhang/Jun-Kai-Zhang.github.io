@@ -242,9 +242,8 @@ h1 {
 /* About */
 
 .interests {
-  margin-top: 1.75rem;
   display: grid;
-  gap: 1rem;
+  gap: 1.25rem;
 }
 
 .interests dt {
