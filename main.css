@@ -136,6 +136,13 @@ h1 {
   margin-bottom: 1.5rem;
 }
 
+.affil {
+  font-family: var(--sans);
+  font-size: 1rem;
+  color: var(--slate);
+  margin: -0.75rem 0 1.5rem;
+}
+
 .cn {
   display: inline-block;
   font-size: 0.42em;
