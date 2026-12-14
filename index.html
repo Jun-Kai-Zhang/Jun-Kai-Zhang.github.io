@@ -4,294 +4,344 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Junkai Zhang</title>
-  <meta name="description" content="Academic website for Junkai Zhang, CS PhD candidate at UCLA.">
+  <meta name="description" content="Junkai Zhang is a Ph.D. candidate in Computer Science at UCLA working on LLM post-training, reinforcement learning, and agents.">
+  <meta name="color-scheme" content="light dark">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400&display=swap">
   <link rel="stylesheet" href="main.css">
 </head>
 <body>
 
-  <nav>
-    <a href="#" class="nav-name">Junkai Zhang</a>
-    <div class="nav-links">
-      <a href="#about">About</a>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a href="#top" class="wordmark">Junkai Zhang</a>
+    <nav aria-label="Sections">
+      <a href="#research">Research</a>
       <a href="#publications">Publications</a>
       <a href="#experience">Experience</a>
-      <a href="#teaching">Teaching</a>
-      <a href="CV.pdf" target="_blank">CV</a>
-    </div>
-  </nav>
+      <a href="CV.pdf">CV</a>
+    </nav>
+  </header>
 
-  <main>
+  <main id="main">
 
-    <!-- Hero -->
-    <section class="hero">
-      <div class="hero-content">
-        <img src="./images/self-portrait/me.png" alt="Junkai Zhang" class="avatar">
-        <div>
-          <h1>Junkai Zhang <span class="cn">张峻恺</span></h1>
-          <p class="subtitle">CS PhD Candidate @ UCLA</p>
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <h1>Junkai Zhang <span class="cn" lang="zh-Hans">张峻恺</span></h1>
+        <p class="lede">
+          Ph.D. candidate in Computer Science at UCLA. I study how to post-train large
+          language models with reinforcement learning: where the rewards come from, what
+          data to train on, and how to build agents that solve hard problems in science
+          and finance.
+        </p>
+        <ul class="contact">
+          <li><a href="mailto:jkzhang@ucla.edu">jkzhang@ucla.edu</a></li>
+          <li><a href="CV.pdf">CV (PDF)</a></li>
+          <li><a href="https://scholar.google.com/citations?user=BgkFlTYAAAAJ&amp;hl=en">Google Scholar</a></li>
+          <li><a href="https://www.semanticscholar.org/author/Junkai-Zhang/2211594196">Semantic Scholar</a></li>
+          <li><a href="https://www.linkedin.com/in/junkai-zhang-878787208/">LinkedIn</a></li>
+        </ul>
+      </div>
+      <img class="portrait" src="images/self-portrait/me-560.jpg" width="560" height="560"
+           alt="Junkai Zhang, smiling, outdoors at night under trees lit in blue">
+    </section>
+
+    <figure class="tail" aria-hidden="true">
+      <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <line class="tail-axis" x1="0" y1="118.5" x2="1200" y2="118.5" />
+        <path class="tail-fill" d="M704 118 704 82.9 708 83.5 712 84.0 716 84.6 720 85.2 724 85.8 728 86.3 732 86.9 736 87.4 740 87.9 744 88.4 748 89.0 752 89.5 756 90.0 760 90.5 764 91.0 768 91.4 772 91.9 776 92.4 780 92.8 784 93.3 788 93.7 792 94.2 796 94.6 800 95.0 804 95.4 808 95.8 812 96.3 816 96.7 820 97.0 824 97.4 828 97.8 832 98.2 836 98.6 840 98.9 844 99.3 848 99.6 852 100.0 856 100.3 860 100.6 864 101.0 868 101.3 872 101.6 876 101.9 880 102.2 884 102.5 888 102.8 892 103.1 896 103.4 900 103.7 904 104.0 908 104.2 912 104.5 916 104.8 920 105.0 924 105.3 928 105.5 932 105.8 936 106.0 940 106.2 944 106.5 948 106.7 952 106.9 956 107.1 960 107.3 964 107.6 968 107.8 972 108.0 976 108.2 980 108.4 984 108.6 988 108.7 992 108.9 996 109.1 1000 109.3 1004 109.5 1008 109.6 1012 109.8 1016 110.0 1020 110.1 1024 110.3 1028 110.5 1032 110.6 1036 110.8 1040 110.9 1044 111.0 1048 111.2 1052 111.3 1056 111.5 1060 111.6 1064 111.7 1068 111.9 1072 112.0 1076 112.1 1080 112.2 1084 112.4 1088 112.5 1092 112.6 1096 112.7 1100 112.8 1104 112.9 1108 113.0 1112 113.1 1116 113.2 1120 113.3 1124 113.4 1128 113.5 1132 113.6 1136 113.7 1140 113.8 1144 113.9 1148 114.0 1152 114.1 1156 114.1 1160 114.2 1164 114.3 1168 114.4 1172 114.5 1176 114.5 1180 114.6 1184 114.7 1188 114.8 1192 114.8 1196 114.9 1200 115.0 1200 118Z" />
+        <path class="tail-curve" pathLength="1" d="M0 118.0 4 117.8 8 117.4 12 116.6 16 115.6 20 114.4 24 113.0 28 111.3 32 109.5 36 107.6 40 105.5 44 103.3 48 101.0 52 98.6 56 96.1 60 93.6 64 91.0 68 88.3 72 85.7 76 83.0 80 80.3 84 77.6 88 74.9 92 72.2 96 69.5 100 66.9 104 64.3 108 61.7 112 59.1 116 56.6 120 54.1 124 51.7 128 49.3 132 47.0 136 44.7 140 42.5 144 40.4 148 38.3 152 36.3 156 34.3 160 32.4 164 30.6 168 28.9 172 27.2 176 25.6 180 24.0 184 22.5 188 21.1 192 19.8 196 18.5 200 17.3 204 16.2 208 15.1 212 14.1 216 13.1 220 12.2 224 11.4 228 10.7 232 10.0 236 9.3 240 8.8 244 8.2 248 7.8 252 7.4 256 7.0 260 6.7 264 6.5 268 6.3 272 6.2 276 6.1 280 6.0 284 6.0 288 6.0 292 6.1 296 6.2 300 6.4 304 6.6 308 6.9 312 7.1 316 7.5 320 7.8 324 8.2 328 8.6 332 9.1 336 9.5 340 10.0 344 10.6 348 11.1 352 11.7 356 12.3 360 13.0 364 13.6 368 14.3 372 15.0 376 15.7 380 16.4 384 17.2 388 17.9 392 18.7 396 19.5 400 20.3 404 21.1 408 22.0 412 22.8 416 23.7 420 24.5 424 25.4 428 26.3 432 27.2 436 28.1 440 29.0 444 29.9 448 30.8 452 31.7 456 32.6 460 33.5 464 34.5 468 35.4 472 36.3 476 37.2 480 38.2 484 39.1 488 40.0 492 41.0 496 41.9 500 42.8 504 43.8 508 44.7 512 45.6 516 46.5 520 47.4 524 48.3 528 49.3 532 50.2 536 51.1 540 52.0 544 52.8 548 53.7 552 54.6 556 55.5 560 56.4 564 57.2 568 58.1 572 58.9 576 59.8 580 60.6 584 61.4 588 62.3 592 63.1 596 63.9 600 64.7 604 65.5 608 66.3 612 67.1 616 67.8 620 68.6 624 69.4 628 70.1 632 70.9 636 71.6 640 72.3 644 73.0 648 73.7 652 74.4 656 75.1 660 75.8 664 76.5 668 77.2 672 77.8 676 78.5 680 79.1 684 79.8 688 80.4 692 81.0 696 81.7 700 82.3 704 82.9 708 83.5 712 84.0 716 84.6 720 85.2 724 85.8 728 86.3 732 86.9 736 87.4 740 87.9 744 88.4 748 89.0 752 89.5 756 90.0 760 90.5 764 91.0 768 91.4 772 91.9 776 92.4 780 92.8 784 93.3 788 93.7 792 94.2 796 94.6 800 95.0 804 95.4 808 95.8 812 96.3 816 96.7 820 97.0 824 97.4 828 97.8 832 98.2 836 98.6 840 98.9 844 99.3 848 99.6 852 100.0 856 100.3 860 100.6 864 101.0 868 101.3 872 101.6 876 101.9 880 102.2 884 102.5 888 102.8 892 103.1 896 103.4 900 103.7 904 104.0 908 104.2 912 104.5 916 104.8 920 105.0 924 105.3 928 105.5 932 105.8 936 106.0 940 106.2 944 106.5 948 106.7 952 106.9 956 107.1 960 107.3 964 107.6 968 107.8 972 108.0 976 108.2 980 108.4 984 108.6 988 108.7 992 108.9 996 109.1 1000 109.3 1004 109.5 1008 109.6 1012 109.8 1016 110.0 1020 110.1 1024 110.3 1028 110.5 1032 110.6 1036 110.8 1040 110.9 1044 111.0 1048 111.2 1052 111.3 1056 111.5 1060 111.6 1064 111.7 1068 111.9 1072 112.0 1076 112.1 1080 112.2 1084 112.4 1088 112.5 1092 112.6 1096 112.7 1100 112.8 1104 112.9 1108 113.0 1112 113.1 1116 113.2 1120 113.3 1124 113.4 1128 113.5 1132 113.6 1136 113.7 1140 113.8 1144 113.9 1148 114.0 1152 114.1 1156 114.1 1160 114.2 1164 114.3 1168 114.4 1172 114.5 1176 114.5 1180 114.6 1184 114.7 1188 114.8 1192 114.8 1196 114.9 1200 115.0" />
+      </svg>
+    </figure>
+
+    <section class="block" id="about" aria-labelledby="about-h">
+      <h2 id="about-h">About</h2>
+      <div class="body">
+        <p>
+          I'm a final-year Ph.D. candidate at UCLA, advised by Professor
+          <a href="https://web.cs.ucla.edu/~weiwang/">Wei Wang</a>, and expect to graduate
+          in March 2027. Before UCLA, I studied mathematics at Tsinghua University, with a
+          minor in philosophy.
+        </p>
+        <dl class="interests">
+          <div>
+            <dt>Reinforcement learning</dt>
+            <dd>Data synthesis and algorithm design for effective RL post-training of LLMs.</dd>
+          </div>
+          <div>
+            <dt>Agents</dt>
+            <dd>Agentic data synthesis, evaluation, and harnesses for complex problem solving.</dd>
+          </div>
+          <div>
+            <dt>AI for science and finance</dt>
+            <dd>Domain-specific post-training, agent development, and evaluation.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="block" id="research" aria-labelledby="research-h">
+      <h2 id="research-h">Selected research</h2>
+      <div class="body">
+        <article class="feature">
+          <h3><a href="https://arxiv.org/abs/2509.21500">Chasing the Tail</a></h3>
+          <p class="venue">ICLR 2026</p>
+          <p>Synthesizes rubrics for reward modeling that distinguish responses at the
+            high-reward tail, mitigating reward over-optimization in LLM RL post-training.</p>
           <p class="links">
-            <a href="mailto:jkzhang@ucla.edu">Email</a>
-            <span class="sep">/</span>
-            <a href="https://scholar.google.com/citations?user=BgkFlTYAAAAJ&hl=en-EN" target="_blank">Google Scholar</a>
-            <span class="sep">/</span>
-            <a href="https://www.semanticscholar.org/author/Junkai-Zhang/2211594196" target="_blank">Semantic Scholar</a>
-            <span class="sep">/</span>
-            <a href="https://www.linkedin.com/in/junkai-zhang-878787208/" target="_blank">LinkedIn</a>
-            <span class="sep">/</span>
-            <a href="CV.pdf" target="_blank">CV</a>
+            <a href="https://arxiv.org/abs/2509.21500">Paper</a>
+            <a href="https://github.com/Jun-Kai-Zhang/rubrics">Code</a>
+            <a href="https://huggingface.co/datasets/JunkaiZ/Rubrics">Dataset</a>
           </p>
-        </div>
+        </article>
+        <article class="feature">
+          <h3><a href="https://arxiv.org/abs/2606.16122">Thinking with Visual Grounding</a></h3>
+          <p class="venue">Findings of EMNLP 2026</p>
+          <p>Builds data pipelines that synthesize visually grounded reasoning traces and
+            trains VLMs via RL with grounding-aware rewards.</p>
+          <p class="links">
+            <a href="https://arxiv.org/abs/2606.16122">Paper</a>
+            <a href="https://github.com/Jun-Kai-Zhang/visually_grounded_thinking">Code</a>
+            <a href="https://huggingface.co/datasets/JunkaiZ/TVG">Dataset</a>
+          </p>
+        </article>
+        <article class="feature">
+          <h3><a href="https://arxiv.org/abs/2502.05163">Enhancing LLM Safety Through a Theoretical Minimax Game Lens</a></h3>
+          <p class="venue">AISTATS 2026</p>
+          <p>Co-trains a data generator and a guardrail model for multilingual safety,
+            formulated as an adversarial two-player game.</p>
+          <p class="links">
+            <a href="https://arxiv.org/abs/2502.05163">Paper</a>
+            <a href="https://github.com/yihedeng9/DuoGuard">Code</a>
+            <a href="https://huggingface.co/collections/DuoGuard/duoguard-models">Model</a>
+          </p>
+        </article>
       </div>
     </section>
 
-    <!-- About -->
-    <section id="about">
-      <h2>About</h2>
-      <p>
-        I'm a final year Ph.D. candidate in Computer Science at UCLA, advised by Professor
-        <a href="https://web.cs.ucla.edu/~weiwang/">Wei Wang</a>.
-        I am broadly interested in Large Language Model post-training.
-        I received my B.S. in Mathematics from Tsinghua University in 2022, with a minor in Philosophy.
-      </p>
-    </section>
-
-    <!-- Education -->
-    <section id="education">
-      <h2>Education</h2>
-
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">UCLA</span>
-          <span class="entry-date">Sep 2022 – Present</span>
-        </div>
-        <p class="entry-detail">Ph.D. in Computer Science</p>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">Tsinghua University</span>
-          <span class="entry-date">Aug 2018 – Jun 2022</span>
-        </div>
-        <p class="entry-detail">B.S. in Mathematics, Minor in Philosophy</p>
-      </div>
-    </section>
-
-    <!-- Experience -->
-    <section id="experience">
-      <h2>Experience</h2>
-
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">Point72</span>
-          <span class="entry-date">Jun 2026 – Present</span>
-        </div>
-        <p class="entry-detail">Quantitative Researcher Intern, New York, NY</p>
-      </div>
-      
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">Google</span>
-          <span class="entry-date">Oct 2025 – Dec 2025</span>
-        </div>
-        <p class="entry-detail">Student Researcher, Los Angeles, CA</p>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">Scale AI</span>
-          <span class="entry-date">Jun 2025 – Sep 2025</span>
-        </div>
-        <p class="entry-detail">Post-training Research Intern, San Francisco, CA</p>
+    <section class="block" id="experience" aria-labelledby="experience-h">
+      <h2 id="experience-h">Experience</h2>
+      <div class="body">
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Point72 Asset Management</h3>
+            <p class="when">Jun – Sep 2026</p>
+          </div>
+          <p class="role">Quantitative Researcher Intern, New York</p>
+          <ul>
+            <li>Post-trained and evaluated LLMs as AI analysts for hedge fund trading, using internal financial research data.</li>
+            <li>Derived alpha signals from post-trained LLMs and backtested their performance in quantitative equity trading.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Google</h3>
+            <p class="when">Oct – Dec 2025</p>
+          </div>
+          <p class="role">Student Researcher, Los Angeles</p>
+          <ul>
+            <li>Developed finance agents.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Scale AI</h3>
+            <p class="when">Jun – Sep 2025</p>
+          </div>
+          <p class="role">Research Intern, San Francisco</p>
+          <ul>
+            <li>Investigated rubric synthesis for reward modeling to mitigate reward over-optimization in LLM post-training, published as <a href="https://arxiv.org/abs/2509.21500">Chasing the Tail</a> (ICLR 2026).</li>
+          </ul>
+        </article>
       </div>
     </section>
 
-    <!-- Publications -->
-    <section id="publications">
-      <h2>Publications</h2>
-
-      <h3>Selected Works</h3>
-
-      <div class="pub">
-        <p class="pub-title">Thinking with Visual Grounding</p>
-        <p class="pub-authors"><strong>Junkai Zhang</strong>, Yihe Deng, Kai-Wei Chang, Wei Wang</p>
-        <p class="pub-venue">EMNLP 2026 Findings</p>
-        <p class="pub-links">
-          <a href="https://arxiv.org/abs/2606.16122">Paper</a>
-          <a href="https://github.com/Jun-Kai-Zhang/visually_grounded_thinking">Code</a>
-          <a href="https://huggingface.co/datasets/JunkaiZ/TVG">Dataset</a>
-        </p>
-      </div>
-
-      <div class="pub">
-        <p class="pub-title">Chasing the Tail: Effective Rubric-based Reward Modeling for Large Language Model Post-Training</p>
-        <p class="pub-authors"><strong>Junkai Zhang*</strong>, Zihao Wang*, Lin Gui*, Swarnashree Mysore Sathyendra, Jaehwan Jeong, Victor Veitch, Wei Wang, Yunzhong He, Bing Liu, Lifeng Jin</p>
-        <p class="pub-venue">ICLR 2026</p>
-        <p class="pub-links">
-          <a href="https://arxiv.org/abs/2509.21500">Paper</a>
-          <a href="https://github.com/Jun-Kai-Zhang/rubrics">Code</a>
-          <a href="https://huggingface.co/datasets/JunkaiZ/Rubrics">Dataset</a>
-        </p>
-      </div>
-
-      <div class="pub">
-        <p class="pub-title">DuoGuard: A Two-Player RL-Driven Framework for Multilingual LLM Guardrails</p>
-        <p class="pub-authors">Yihe Deng*, Yu Yang*, <strong>Junkai Zhang*</strong>, Wei Wang, Bo Li</p>
-        <p class="pub-venue">AISTATS 2026</p>
-        <p class="pub-links">
-          <a href="https://arxiv.org/abs/2502.05163">Paper</a>
-          <a href="https://github.com/yihedeng9/DuoGuard">Code</a>
-          <a href="https://huggingface.co/collections/DuoGuard/duoguard-models">Model</a>
-        </p>
-      </div>
-
-      <h3>Reinforcement Learning</h3>
-
-      <div class="pub">
-        <p class="pub-title">Uncertainty-Aware Reward-Free Exploration with General Function Approximation</p>
-        <p class="pub-authors"><strong>Junkai Zhang*</strong>, Weitong Zhang*, Dongruo Zhou, Quanquan Gu</p>
-        <p class="pub-venue">ICML 2024</p>
-        <p class="pub-links">
-          <a href="https://arxiv.org/abs/2406.16255">Paper</a>
-          <a href="https://github.com/Jun-Kai-Zhang/gfa-rfe">Code</a>
-        </p>
-      </div>
-
-      <div class="pub">
-        <p class="pub-title">Optimal Horizon-Free Reward-Free Exploration for Linear Mixture MDPs</p>
-        <p class="pub-authors"><strong>Junkai Zhang</strong>, Weitong Zhang, Quanquan Gu</p>
-        <p class="pub-venue">ICML 2023</p>
-        <p class="pub-links">
-          <a href="https://arxiv.org/abs/2303.10165">Paper</a>
-        </p>
-      </div>
-
-      <h3>Optimization Methods</h3>
-
-      <div class="pub">
-        <p class="pub-title">Why Does Sharpness-Aware Minimization Generalize Better Than SGD?</p>
-        <p class="pub-authors">Zixiang Chen*, <strong>Junkai Zhang*</strong>, Yiwen Kou, Xiangning Chen, Cho-Jui Hsieh, Quanquan Gu</p>
-        <p class="pub-venue">NeurIPS 2023</p>
-        <p class="pub-links">
-          <a href="https://arxiv.org/abs/2310.07269">Paper</a>
-        </p>
-      </div>
-
-      <h3>AI for Science</h3>
-
-
-      <div class="pub">
-        <p class="pub-title">METASYMBO: Multi-Agent Language-Guided Metamaterial Discovery via Symbolic Latent Evolution</p>
-        <p class="pub-authors">Jianpeng Chen, Wangzhi Zhan, Dongqi Fu, <strong>Junkai Zhang</strong>, Zian Jia, Ling Li, Wei Wang, Dawei Zhou</p>
-        <p class="pub-venue">COLM 2026</p>
-        <p class="pub-links">
-          <a href="https://arxiv.org/abs/2604.27300">Paper</a>
-        </p>
-      </div>
-
-      
-      <div class="pub">
-        <p class="pub-title">MatSciBench: Benchmarking the Reasoning Ability of LLM in Material Science</p>
-        <p class="pub-authors"><strong>Junkai Zhang*</strong>, Jingru Gan*, Zian Jia, Changquan Gu, Jianpeng Chen, Xiaoxuan Wang, Yanqiao Zhu, Mingyu Derek Ma, Dawei Zhou, Ling Li, Wei Wang</p>
-        <p class="pub-venue">KDD 2026</p>
-        <p class="pub-links">
-          <a href="https://arxiv.org/abs/2510.12171">Paper</a>
-          <a href="https://github.com/jun-kai-zhang/MatSciBench">Code</a>
-          <a href="https://huggingface.co/datasets/JunkaiZ/MatSciBench">Dataset</a>
-        </p>
-      </div>
-
-      <div class="pub">
-        <p class="pub-title">MetaScientist: A Human-AI Synergistic Framework for Automated Mechanical Metamaterial Design</p>
-        <p class="pub-authors">Jingyuan Qi, Zian Jia, Minqian Liu, Wangzhi Zhan, <strong>Junkai Zhang</strong>, Xiaofei Wen, Jingru Gan, Jianpeng Chen, Qin Liu, Mingyu Derek Ma, Bangzheng Li, Haohui Wang, Adithya Kulkarni, Muhao Chen, Dawei Zhou, Ling Li, Wei Wang, Lifu Huang</p>
-        <p class="pub-venue">NAACL 2025 Demo</p>
-        <p class="pub-links">
-          <a href="https://arxiv.org/abs/2412.16270">Paper</a>
-        </p>
-      </div>
-
-      <div class="pub">
-        <p class="pub-title">Protein Large Language Models: A Comprehensive Survey</p>
-        <p class="pub-authors">Yijia Xiao, Wanjia Zhao, <strong>Junkai Zhang</strong>, Yiqiao Jin, Han Zhang, Zhicheng Ren, Renliang Sun, Haixin Wang, Guancheng Wan, Pan Lu, Xiao Luo, Yu Zhang, James Zou, Yizhou Sun, Wei Wang</p>
-        <p class="pub-venue">EMNLP 2025 Findings</p>
-        <p class="pub-links">
-          <a href="https://arxiv.org/abs/2502.17504">Paper</a>
-        </p>
-      </div>
-
-      <div class="pub">
-        <p class="pub-title">MetamatBench: Integrating Heterogeneous Data, Computational Tools, and Visual Interface for Metamaterial Discovery</p>
-        <p class="pub-authors">Jianpeng Chen, Wangzhi Zhan, Haohui Wang, Zian Jia, Jingru Gan, <strong>Junkai Zhang</strong>, Jingyuan Qi, Tingwei Chen, Lifu Huang, Muhao Chen, Ling Li, Wei Wang, Dawei Zhou</p>
-        <p class="pub-venue">KDD 2025</p>
-        <p class="pub-links">
-          <a href="https://arxiv.org/abs/2505.20299">Paper</a>
-          <a href="https://github.com/cjpcool/Metamaterial-Benchmark">Code</a>
-        </p>
-      </div>
-
-      <div class="pub">
-        <p class="pub-title">Neural network-assisted personalized handwriting analysis for Parkinson's disease diagnostics</p>
-        <p class="pub-authors">Guorui Chen, Trinny Tat, Yihao Zhou, Zhaoqi Duan, <strong>Junkai Zhang</strong>, Kamryn Scott, Xun Zhao, Zeyang Liu, Wei Wang, Song Li, Katy A. Cross, Jun Chen</p>
-        <p class="pub-venue">Nature Chemical Engineering</p>
-        <p class="pub-links">
-          <a href="https://www.nature.com/articles/s44286-025-00219-5">Paper</a>
-        </p>
-      </div>
-
-      <div class="pub">
-        <p class="pub-title">Self-powered in-stent restenosis diagnosis via magnetoelastic stents</p>
-        <p class="pub-authors">Guorui Chen, Wi Jin Kim, Youcheng Yang, Yan-Ruide Li, Jing Tian, <strong>Junkai Zhang</strong>, Xun Zhao, Kamryn Scott, Lily G. Defelice, Zeyang Liu, Jing Xu, Tzuchun Chung, Jarod Carol, Yihao Zhou, Anthony C. Wang, Olujimi A. Ajijola, Paul S. Weiss, Wei Wang, Song Li, Geoffrey P. Colby, Jun Chen</p>
-        <p class="pub-venue">Nature Cardiovascular Research</p>
-        <p class="pub-links">
-          <a href="https://www.nature.com/articles/s44161-025-00773-4">Paper</a>
-        </p>
-      </div>
-
-      <div class="pub">
-        <p class="pub-title">Continuous Treatment Effect Modeling in Multi-agent Dynamical Systems</p>
-        <p class="pub-authors">Zijie Huang*, Jeehyun Hwang*, <strong>Junkai Zhang*</strong>, Jinwoo Baik, Weitong Zhang, Quanquan Gu, Dominik Wodarz, Yizhou Sun, Wei Wang</p>
-        <p class="pub-venue">WWW 2024</p>
-        <p class="pub-links">
-          <a href="https://arxiv.org/abs/2403.00178">Paper</a>
-        </p>
-      </div>
-
-      <h3>Generative Models</h3>
-
-      <div class="pub">
-        <p class="pub-title">Fast Sampling via De-randomization for Discrete Diffusion Models</p>
-        <p class="pub-authors">Zixiang Chen, Huizhuo Yuan, Yongqian Li, Yiwen Kou, <strong>Junkai Zhang</strong>, Quanquan Gu</p>
-        <p class="pub-venue">NeurIPS 2024</p>
-        <p class="pub-links">
-          <a href="https://arxiv.org/abs/2312.09193">Paper</a>
-          <a href="https://github.com/uclaml/DNDM">Code</a>
-        </p>
-      </div>
-
-    </section>
-
-    <!-- Teaching -->
-    <section id="teaching">
-      <h2>Teaching</h2>
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">Teaching Assistant, UCLA</span>
-          <span class="entry-date">Fall 2023 – Spring 2025</span>
-        </div>
-        <p class="entry-detail">CS 31/32 (Intro to CS I, II), CS 180 (Algorithms and Complexity)</p>
+    <section class="block" id="education" aria-labelledby="education-h">
+      <h2 id="education-h">Education</h2>
+      <div class="body">
+        <article class="entry">
+          <div class="entry-head">
+            <h3>University of California, Los Angeles</h3>
+            <p class="when">2022 – Mar 2027 (expected)</p>
+          </div>
+          <p class="role">Ph.D. in Computer Science, advised by Professor Wei Wang</p>
+        </article>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Tsinghua University</h3>
+            <p class="when">2018 – 2022</p>
+          </div>
+          <p class="role">B.S. in Mathematics, minor in Philosophy</p>
+        </article>
       </div>
     </section>
 
-    <!-- Services -->
-    <section id="services">
-      <h2>Services</h2>
-      <p><strong>Conference Reviewer</strong>: ICML [2025], ICLR [2024–2026], NeurIPS [2025], NAACL [2025], AAAI [2024–2025], AISTATS [2024]</p>
+    <section class="block" id="publications" aria-labelledby="publications-h">
+      <h2 id="publications-h">Publications</h2>
+      <div class="body">
+        <p class="note">* Equal contribution</p>
+
+        <h3 class="topic">LLM post-training and agents</h3>
+        <ol class="pubs">
+          <li>
+            <p class="title">Chasing the Tail: Effective Rubric-based Reward Modeling for Large Language Model Post-Training</p>
+            <p class="authors"><b>Junkai Zhang*</b>, Zihao Wang*, Lin Gui*, Swarnashree Mysore Sathyendra, Jaehwan Jeong, Victor Veitch, Wei Wang, Yunzhong He, Bing Liu, Lifeng Jin</p>
+            <p class="meta"><span class="venue">ICLR 2026</span>
+              <a href="https://arxiv.org/abs/2509.21500">Paper</a>
+              <a href="https://github.com/Jun-Kai-Zhang/rubrics">Code</a>
+              <a href="https://huggingface.co/datasets/JunkaiZ/Rubrics">Dataset</a></p>
+          </li>
+          <li>
+            <p class="title">Thinking with Visual Grounding</p>
+            <p class="authors"><b>Junkai Zhang</b>, Yihe Deng, Kai-Wei Chang, Wei Wang</p>
+            <p class="meta"><span class="venue">Findings of EMNLP 2026</span>
+              <a href="https://arxiv.org/abs/2606.16122">Paper</a>
+              <a href="https://github.com/Jun-Kai-Zhang/visually_grounded_thinking">Code</a>
+              <a href="https://huggingface.co/datasets/JunkaiZ/TVG">Dataset</a></p>
+          </li>
+          <li>
+            <p class="title">Enhancing LLM Safety Through a Theoretical Minimax Game Lens</p>
+            <p class="authors">Yihe Deng*, Yu Yang*, <b>Junkai Zhang*</b>, Wei Wang, Bo Li</p>
+            <p class="meta"><span class="venue">AISTATS 2026</span>
+              <a href="https://arxiv.org/abs/2502.05163">Paper</a>
+              <a href="https://github.com/yihedeng9/DuoGuard">Code</a>
+              <a href="https://huggingface.co/collections/DuoGuard/duoguard-models">Model</a></p>
+          </li>
+          <li>
+            <p class="title">ACLArena: Agent Continue Learning in Multi-stage Post-training</p>
+            <p class="authors">Haixin Wang, Xiaoxuan Wang, <b>Junkai Zhang</b>, …, Chenguang Wang, Jason Cong, Yizhou Sun, Wei Wang</p>
+            <p class="meta"><span class="venue">arXiv preprint 2026</span></p>
+          </li>
+        </ol>
+
+        <h3 class="topic">Reinforcement learning</h3>
+        <ol class="pubs">
+          <li>
+            <p class="title">Uncertainty-Aware Reward-Free Exploration with General Function Approximation</p>
+            <p class="authors"><b>Junkai Zhang*</b>, Weitong Zhang*, Dongruo Zhou, Quanquan Gu</p>
+            <p class="meta"><span class="venue">ICML 2024</span>
+              <a href="https://arxiv.org/abs/2406.16255">Paper</a>
+              <a href="https://github.com/Jun-Kai-Zhang/gfa-rfe">Code</a></p>
+          </li>
+          <li>
+            <p class="title">Optimal Horizon-Free Reward-Free Exploration for Linear Mixture MDPs</p>
+            <p class="authors"><b>Junkai Zhang</b>, Weitong Zhang, Quanquan Gu</p>
+            <p class="meta"><span class="venue">ICML 2023</span>
+              <a href="https://arxiv.org/abs/2303.10165">Paper</a></p>
+          </li>
+        </ol>
+
+        <h3 class="topic">Optimization methods</h3>
+        <ol class="pubs">
+          <li>
+            <p class="title">Why Does Sharpness-Aware Minimization Generalize Better Than SGD?</p>
+            <p class="authors">Zixiang Chen*, <b>Junkai Zhang*</b>, Yiwen Kou, Xiangning Chen, Cho-Jui Hsieh, Quanquan Gu</p>
+            <p class="meta"><span class="venue">NeurIPS 2023</span>
+              <a href="https://arxiv.org/abs/2310.07269">Paper</a></p>
+          </li>
+        </ol>
+
+        <h3 class="topic">Generative models</h3>
+        <ol class="pubs">
+          <li>
+            <p class="title">Fast Sampling via Discrete Non-Markov Diffusion Models with Predetermined Transition Time</p>
+            <p class="authors">Zixiang Chen, Huizhuo Yuan, Yongqian Li, Yiwen Kou, <b>Junkai Zhang</b>, Quanquan Gu</p>
+            <p class="meta"><span class="venue">NeurIPS 2024</span>
+              <a href="https://arxiv.org/abs/2312.09193">Paper</a>
+              <a href="https://github.com/uclaml/DNDM">Code</a></p>
+          </li>
+        </ol>
+
+        <h3 class="topic">AI for science</h3>
+        <ol class="pubs">
+          <li>
+            <p class="title">MatSciBench: Benchmarking the Reasoning Ability of Large Language Models in Materials Science</p>
+            <p class="authors"><b>Junkai Zhang*</b>, Jingru Gan*, Zian Jia, Changquan Gu, Jianpeng Chen, Xiaoxuan Wang, Yanqiao Zhu, Mingyu Derek Ma, Dawei Zhou, Ling Li, Wei Wang</p>
+            <p class="meta"><span class="venue">KDD 2026</span>
+              <a href="https://arxiv.org/abs/2510.12171">Paper</a>
+              <a href="https://github.com/jun-kai-zhang/MatSciBench">Code</a>
+              <a href="https://huggingface.co/datasets/JunkaiZ/MatSciBench">Dataset</a></p>
+          </li>
+          <li>
+            <p class="title">METASYMBO: Multi-Agent Language-Guided Metamaterial Discovery via Symbolic Latent Evolution</p>
+            <p class="authors">Jianpeng Chen, Wangzhi Zhan, Dongqi Fu, <b>Junkai Zhang</b>, Zian Jia, Ling Li, Wei Wang, Dawei Zhou</p>
+            <p class="meta"><span class="venue">COLM 2026</span>
+              <a href="https://arxiv.org/abs/2604.27300">Paper</a></p>
+          </li>
+          <li>
+            <p class="title">Autonomous Agents for Scientific Discovery: Orchestrating Scientists, Language, Code, and Physics</p>
+            <p class="authors">Lianhao Zhou, Hongyi Ling, Cong Fu, …, <b>Junkai Zhang</b>, …, Heng Ji, Wei Wang, Marinka Zitnik, Shuiwang Ji</p>
+            <p class="meta"><span class="venue">arXiv preprint 2025</span></p>
+          </li>
+          <li>
+            <p class="title">MetaScientist: A Human-AI Synergistic Framework for Automated Mechanical Metamaterial Design</p>
+            <p class="authors">Jingyuan Qi, Zian Jia, Minqian Liu, Wangzhi Zhan, <b>Junkai Zhang</b>, Xiaofei Wen, Jingru Gan, Jianpeng Chen, Qin Liu, Mingyu Derek Ma, Bangzheng Li, Haohui Wang, Adithya Kulkarni, Muhao Chen, Dawei Zhou, Ling Li, Wei Wang, Lifu Huang</p>
+            <p class="meta"><span class="venue">NAACL 2025 Demo</span>
+              <a href="https://arxiv.org/abs/2412.16270">Paper</a></p>
+          </li>
+          <li>
+            <p class="title">Protein Large Language Models: A Comprehensive Survey</p>
+            <p class="authors">Yijia Xiao, Wanjia Zhao, <b>Junkai Zhang</b>, Yiqiao Jin, Han Zhang, Zhicheng Ren, Renliang Sun, Haixin Wang, Guancheng Wan, Pan Lu, Xiao Luo, Yu Zhang, James Zou, Yizhou Sun, Wei Wang</p>
+            <p class="meta"><span class="venue">Findings of EMNLP 2025</span>
+              <a href="https://arxiv.org/abs/2502.17504">Paper</a></p>
+          </li>
+          <li>
+            <p class="title">MetamatBench: Integrating Heterogeneous Data, Computational Tools, and Visual Interface for Metamaterial Discovery</p>
+            <p class="authors">Jianpeng Chen, Wangzhi Zhan, Haohui Wang, Zian Jia, Jingru Gan, <b>Junkai Zhang</b>, Jingyuan Qi, Tingwei Chen, Lifu Huang, Muhao Chen, Ling Li, Wei Wang, Dawei Zhou</p>
+            <p class="meta"><span class="venue">KDD 2025</span>
+              <a href="https://arxiv.org/abs/2505.20299">Paper</a>
+              <a href="https://github.com/cjpcool/Metamaterial-Benchmark">Code</a></p>
+          </li>
+          <li>
+            <p class="title">Neural network-assisted personalized handwriting analysis for Parkinson's disease diagnostics</p>
+            <p class="authors">Guorui Chen, Trinny Tat, Yihao Zhou, Zhaoqi Duan, <b>Junkai Zhang</b>, Kamryn Scott, Xun Zhao, Zeyang Liu, Wei Wang, Song Li, Katy A. Cross, Jun Chen</p>
+            <p class="meta"><span class="venue">Nature Chemical Engineering 2025</span>
+              <a href="https://www.nature.com/articles/s44286-025-00219-5">Paper</a></p>
+          </li>
+          <li>
+            <p class="title">Self-powered in-stent restenosis diagnosis via magnetoelastic stents</p>
+            <p class="authors">Guorui Chen, Wi Jin Kim, Youcheng Yang, Yan-Ruide Li, Jing Tian, <b>Junkai Zhang</b>, Xun Zhao, Kamryn Scott, Lily G. Defelice, Zeyang Liu, Jing Xu, Tzuchun Chung, Jarod Carol, Yihao Zhou, Anthony C. Wang, Olujimi A. Ajijola, Paul S. Weiss, Wei Wang, Song Li, Geoffrey P. Colby, Jun Chen</p>
+            <p class="meta"><span class="venue">Nature Cardiovascular Research 2026</span>
+              <a href="https://www.nature.com/articles/s44161-025-00773-4">Paper</a></p>
+          </li>
+          <li>
+            <p class="title">Causal Graph ODE: Continuous Treatment Effect Modeling in Multi-agent Dynamical Systems</p>
+            <p class="authors">Zijie Huang*, Jeehyun Hwang*, <b>Junkai Zhang*</b>, Jinwoo Baik, Weitong Zhang, Dominik Wodarz, Yizhou Sun, Quanquan Gu, Wei Wang</p>
+            <p class="meta"><span class="venue">WWW 2024</span>
+              <a href="https://arxiv.org/abs/2403.00178">Paper</a></p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block" id="teaching" aria-labelledby="teaching-h">
+      <h2 id="teaching-h">Teaching</h2>
+      <div class="body">
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Teaching Assistant, UCLA</h3>
+            <p class="when">Fall 2023 – Spring 2025</p>
+          </div>
+          <p class="role">CS 31 and CS 32 (Introduction to Computer Science I and II), CS 180 (Algorithms and Complexity)</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="service" aria-labelledby="service-h">
+      <h2 id="service-h">Service</h2>
+      <div class="body">
+        <p class="role">Conference reviewer for ICML (2025), ICLR (2024–2026), NeurIPS (2025),
+          NAACL (2025), AAAI (2024–2025), and AISTATS (2024–2025).</p>
+      </div>
     </section>
 
   </main>
 
-  <footer>
-    <p>jkzhang [at] ucla.edu &middot; zhang [at] cs.ucla.edu</p>
+  <footer class="site-footer">
+    <p>Email <a href="mailto:jkzhang@ucla.edu">jkzhang@ucla.edu</a> or <a href="mailto:zhang@cs.ucla.edu">zhang@cs.ucla.edu</a></p>
   </footer>
 
 </body>
