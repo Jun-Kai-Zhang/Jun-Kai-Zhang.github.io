@@ -1,0 +1,123 @@
+name: Update CV from Overleaf
+
+on:
+  schedule:
+    # GitHub may delay or skip scheduled runs under load; the actual cadence is
+    # usually much coarser than this.
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Rebuild even if the Overleaf project has not changed"
+        type: boolean
+        default: false
+
+concurrency:
+  group: update-cv
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # push CV.pdf to this repo
+  pages: write      # request a GitHub Pages rebuild after pushing
+  actions: write    # keep this scheduled workflow from being auto-disabled
+
+env:
+  SHA_FILE: .github/cv-overleaf-sha
+
+jobs:
+  update-cv:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout site
+        uses: actions/checkout@v4
+
+      - name: Configure Overleaf credentials
+        env:
+          OVERLEAF_TOKEN: ${{ secrets.OVERLEAF_TOKEN }}
+        run: |
+          set -euo pipefail
+          cat > ~/.netrc <<EOF
+          machine git.overleaf.com
+          login git
+          password ${OVERLEAF_TOKEN}
+          EOF
+          chmod 600 ~/.netrc
+
+      - name: Check whether Overleaf project changed
+        id: check
+        env:
+          OVERLEAF_PROJECT_ID: ${{ secrets.OVERLEAF_PROJECT_ID }}
+          FORCE: ${{ inputs.force || false }}
+        run: |
+          set -euo pipefail
+          remote_sha=$(git ls-remote "https://git.overleaf.com/${OVERLEAF_PROJECT_ID}" HEAD | cut -f1)
+          if [ -z "$remote_sha" ]; then
+            echo "::error::Could not read Overleaf HEAD (check OVERLEAF_PROJECT_ID / OVERLEAF_TOKEN)."
+            exit 1
+          fi
+          last_sha=$(cat "$SHA_FILE" 2>/dev/null || true)
+          echo "Overleaf HEAD: $remote_sha"
+          echo "Last built:    ${last_sha:-<none>}"
+          echo "remote_sha=$remote_sha" >> "$GITHUB_OUTPUT"
+          if [ "$remote_sha" != "$last_sha" ] || [ "$FORCE" = "true" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No Overleaf changes since last build; skipping."
+          fi
+
+      - name: Clone CV from Overleaf
+        if: steps.check.outputs.changed == 'true'
+        env:
+          OVERLEAF_PROJECT_ID: ${{ secrets.OVERLEAF_PROJECT_ID }}
+        run: git clone --depth 1 "https://git.overleaf.com/${OVERLEAF_PROJECT_ID}" "$RUNNER_TEMP/cv"
+
+      - name: Compile CV (TeX Live 2022)
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          docker run --rm \
+            -v "$RUNNER_TEMP/cv:/work" -w /work \
+            texlive/texlive:TL2022-historic \
+            latexmk -pdf -interaction=nonstopmode -file-line-error main.tex
+          sudo chown -R "$(id -u):$(id -g)" "$RUNNER_TEMP/cv"
+          test -f "$RUNNER_TEMP/cv/main.pdf"
+
+      - name: Commit and push CV
+        if: steps.check.outputs.changed == 'true'
+        env:
+          REMOTE_SHA: ${{ steps.check.outputs.remote_sha }}
+        run: |
+          set -euo pipefail
+          cp "$RUNNER_TEMP/cv/main.pdf" CV.pdf
+          echo "$REMOTE_SHA" > "$SHA_FILE"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add CV.pdf "$SHA_FILE"
+          git commit -m "Update CV from Overleaf (${REMOTE_SHA:0:7})"
+
+          # Rebase onto any commits pushed while we were compiling.
+          for attempt in 1 2 3; do
+            if git pull --rebase --quiet && git push; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::Failed to push after 3 attempts."
+          exit 1
+
+      - name: Request GitHub Pages rebuild
+        if: steps.check.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "::warning::Pages rebuild request failed; the push may still trigger a build."
+
+      - name: Keep scheduled workflow enabled
+        # GitHub disables scheduled workflows in public repos after 60 days with
+        # no repository activity. Re-enabling via the API resets that timer.
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/update-cv.yml/enable" || true
