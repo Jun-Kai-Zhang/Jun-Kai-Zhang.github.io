@@ -406,8 +406,8 @@ h1 {
 
 .site-footer p {
   padding-top: 2.5rem;
-  padding-left: calc(var(--rail) + 3rem);
   border-top: 1px solid var(--rule);
+  text-align: center;
 }
 
 /* ── Narrow screens: rail folds above content ── */
@@ -423,7 +423,6 @@ h1 {
 
   .block > h2 { position: static; }
 
-  .site-footer p { padding-left: 0; }
 }
 
 @media (max-width: 560px) {
