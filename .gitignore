@@ -1,0 +1,4 @@
+# Overleaf CV sources: each is its own git repo that pushes to Overleaf.
+# Never commit them here: this repo is public and served by GitHub Pages.
+/website-version/
+/application-version/
